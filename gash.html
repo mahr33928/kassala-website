@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تفاصيل نهر القاش - بوابة كسلا</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Cairo', Tahoma, sans-serif;
+    background: #eaf1f6;
+    color: #333;
+    line-height: 1.9;
+  }
+
+  /* الواجهة العليا */
+  .hero {
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 40px 20px;
+    background:
+      linear-gradient(rgba(10,60,100,.35), rgba(10,60,100,.55)),
+      url('images/gash.jpg') center/cover no-repeat,
+      linear-gradient(135deg, #1e6fa8, #5fb3d9 60%, #d9b26f);
+  }
+  .hero h1 { font-size: 2.6rem; text-shadow: 0 2px 8px rgba(0,0,0,.4); }
+  .hero p  { font-size: 1.2rem; margin-top: 12px; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
+
+  /* المحتوى */
+  .container {
+    max-width: 1100px;
+    margin: -30px auto 40px;
+    background: #f4f8fb;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.12);
+    padding: 40px;
+    display: flex;
+    flex-direction: row;       /* في RTL: النص يمين والصور يسار */
+    gap: 40px;
+    align-items: flex-start;
+  }
+  .text { flex: 1.3; }
+  .gallery { flex: 1; display: flex; flex-direction: column; gap: 20px; }
+
+  .gallery .ph {
+    width: 100%;
+    height: 230px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,.2);
+    background: linear-gradient(135deg, #4f9fcf, #c9a35e);
+  }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
+
+  h2 {
+    color: #0d3b66;
+    font-size: 1.6rem;
+    margin: 10px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d5e0e8;
+  }
+  p { margin-bottom: 14px; font-size: 1.05rem; }
+  .text strong { color: #0d3b66; }
+
+  .btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #2457a7;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background .25s, transform .25s;
+  }
+  .btn:hover { background: #17407e; transform: translateY(-2px); }
+
+  @media (max-width: 800px) {
+    .container { flex-direction: column-reverse; padding: 22px; }
+    .hero h1 { font-size: 2rem; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <h1>نهر القاش</h1>
+  <p>شريان الحياة الموسمي الذي يعانق مدينة كسلا</p>
+</header>
+
+<main class="container">
+  <section class="text">
+    <h2>نبذة عامة وتاريخية</h2>
+    <p>
+      نهر القاش نهر موسمي ينبع من مرتفعات إريتريا ويدخل السودان قرب مدينة كسلا، ثم يعبر المدينة ويمتد شمالاً حتى تتبدد مياهه في رمال الصحراء. يجري النهر في فصل الخريف (يوليو – سبتمبر) بفيضانات قوية، ويجف معظم أيام السنة، وهذا ما يمنحه طابعاً فريداً.
+    </p>
+    <p>
+      ارتبط القاش بتاريخ كسلا وحياة أهلها؛ فقد ترسبت على ضفافه تربة خصبة جعلت من دلتا القاش منطقة زراعية مهمة، اشتهرت بزراعة الفاكهة والخضروات والقطن والذرة، كما اشتهرت كسلا بحدائقها وبساتينها الخضراء.
+    </p>
+
+    <h2>الأنشطة السياحية المميزة</h2>
+    <p><strong>مشاهدة الفيضان:</strong> منظر اندفاع المياه في موسم الخريف مشهد يجذب الأهالي والزوار على ضفاف النهر.</p>
+    <p><strong>الجلوس على الضفاف:</strong> أجواء هادئة وسط الأشجار والرمال، مناسبة للعائلات والتصوير.</p>
+    <p><strong>جولة البساتين:</strong> زيارة المزارع والبساتين المحيطة بالنهر والتعرف على الفواكه والمحاصيل المحلية.</p>
+    <p><strong>رؤية الجبال من النهر:</strong> من ضفاف القاش تظهر جبال التاكا وتوتيل في لوحة طبيعية ساحرة.</p>
+
+    <a href="index.html" class="btn">العودة للرئيسية ←</a>
+  </section>
+
+  <aside class="gallery">
+    <div class="ph"><img src="images/gash1.jpeg" alt="نهر القاش" onerror="this.style.display='none'"></div>
+    <div class="ph"><img src="images/gash2.jpeg" alt="فيضان القاش" onerror="this.style.display='none'"></div>
+    
+  </aside>
+</main>
+
+</body>
+</html>

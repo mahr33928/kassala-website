@@ -1,114 +1,122 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>منتجع الواحة السياحي - بوابة كسلا</title>
-    <style>
-        /* ================= CSS المختصر ================= */
-        body {
-            margin: 0;
-            font-family: 'Segoe UI', Tahoma, sans-serif;
-            background: #f8f9fa;
-            color: #333;
-            line-height: 1.7;
-        }
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>تفاصيل الواحة - بوابة كسلا</title>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: 'Cairo', Tahoma, sans-serif;
+    background: #eaf1f6;
+    color: #333;
+    line-height: 1.9;
+  }
 
-        /* هيدر الصفحة الرئيسي (البانوراما) */
-        .hero-banner {
-            height: 40vh;
-           background-image:url("images/waha1.jpg"); 
-           background-size: cover; 
-            text-align: center;
-            display: flex;
-            flex-direction: column;
-            justify-content: center;
-            align-items: center;
-            color: white;
-            text-align: center;
-            padding: 20px;
-        }
+  /* الواجهة العليا */
+  .hero {
+    min-height: 340px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    padding: 40px 20px;
+    background:
+      linear-gradient(rgba(10,60,100,.35), rgba(10,60,100,.55)),
+      url('images/waha1.jpg') center/cover no-repeat,
+      linear-gradient(135deg, #1e6fa8, #5fb3d9 60%, #d9b26f);
+  }
+  .hero h1 { font-size: 2.6rem; text-shadow: 0 2px 8px rgba(0,0,0,.4); }
+  .hero p  { font-size: 1.2rem; margin-top: 12px; text-shadow: 0 1px 6px rgba(0,0,0,.5); }
 
-        .hero-banner h1 { font-size: 2.3rem; margin-bottom: 8px; }
-        .hero-banner p { font-size: 1.1rem; opacity: 0.9; }
+  /* المحتوى */
+  .container {
+    max-width: 1100px;
+    margin: -30px auto 40px;
+    background: #f4f8fb;
+    border-radius: 18px;
+    box-shadow: 0 8px 30px rgba(0,0,0,.12);
+    padding: 40px;
+    display: flex;
+    flex-direction: row;       /* في RTL: النص يمين والصور يسار */
+    gap: 40px;
+    align-items: flex-start;
+  }
+  .text { flex: 1.3; }
+  .gallery { flex: 1; display: flex; flex-direction: column; gap: 20px; }
 
-        /* تقسيم الشاشة (نصوص على اليمين وصور على اليسار) */
-        .container {
-            max-width: 1100px;
-            margin: 30px auto;
-            padding: 0 20px;
-            display: grid;
-            grid-template-columns: 2fr 1fr;
-            gap: 30px;
-        }
+  .gallery .ph {
+    width: 100%;
+    height: 230px;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(0,0,0,.2);
+    background: linear-gradient(135deg, #4f9fcf, #c9a35e);
+  }
+  .gallery img { width: 100%; height: 100%; object-fit: cover; display: block; }
 
-        /* تنسيق النصوص */
-        .main-content h2 {
-            color: #1a365d;
-            border-bottom: 2px solid #e2e8f0;
-            margin: 25px 0 10px;
-            padding-bottom: 5px;
-        }
+  h2 {
+    color: #0d3b66;
+    font-size: 1.6rem;
+    margin: 10px 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #d5e0e8;
+  }
+  p { margin-bottom: 14px; font-size: 1.05rem; }
+  .text strong { color: #0d3b66; }
 
-        .main-content p { margin-bottom: 15px; text-align: justify; }
+  .btn {
+    display: inline-block;
+    margin-top: 20px;
+    background: #2457a7;
+    color: #fff;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: background .25s, transform .25s;
+  }
+  .btn:hover { background: #17407e; transform: translateY(-2px); }
 
-        /* زر العودة للرئيسية */
-        .back-btn {
-            display: inline-block;
-            margin-top: 20px;
-            padding: 8px 20px;
-            background: #1a365d;
-            color: white;
-            text-decoration: none;
-            border-radius: 5px;
-        }
-
-        /* قسم الصور الجانبية */
-        .sidebar {
-            display: flex;
-            flex-direction: column;
-            gap: 15px;
-        }
-
-        .sidebar img {
-            width: 100%;
-            height: 200px;
-            object-fit: cover;
-            border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
-        }
-
-        /* التوافق مع التلفونات */
-        @media (max-width: 768px) {
-            .container { grid-template-columns: 1fr; }
-            .hero-banner h1 { font-size: 1.8rem; }
-        }
-    </style>
+  @media (max-width: 800px) {
+    .container { flex-direction: column-reverse; padding: 22px; }
+    .hero h1 { font-size: 2rem; }
+  }
+</style>
 </head>
 <body>
 
-    <header class="hero-banner">
-        <h1>منتجع الواحة السياحي</h1>
-        <p>هدوء الطبيعة وروعة الترفيه في قلب عروس الشرق</p>
-    </header>
+<header class="hero">
+  <h1>الواحة</h1>
+  <p>مساحة خضراء للراحة والاستجمام في كسلا</p>
+</header>
 
-    <main class="container">
-        <section class="main-content">
-            <h2>عن المنتجع والأجواء</h2>
-            <p>يعتبر <strong>منتجع الواحة</strong> من المواقع السياحية البارزة والمفضلة للعائلات والشباب في مدينة كسلا. تم تصميمه ليحاكي الواحات الطبيعية، حيث يجمع بين خضرة البساتين والخدمات الترفيهية الحديثة، مما يجعله المكان المثالي لقضاء العطلات والإجازات السعيدة.</p>
+<main class="container">
+  <section class="text">
+    <h2>نبذة عامة وتاريخية</h2>
+    <p>
+      تُعد الواحة من الأماكن المحببة للأهالي والزوار في كسلا، حيث الخضرة والهدوء والأجواء المنعشة التي تخفف حرارة الجو وتمنح العائلات مساحة للراحة.
+    </p>
+    <p>
+      وهي وجهة مناسبة لقضاء الأوقات مع الأصدقاء والعائلة في أحضان الطبيعة.
+    </p>
 
-            <h2>الخدمات والمرافق الترفيهية</h2>
-            <p><strong>المسابح والجلسات المائية:</strong> يضم المنتجع مسابح واسعة مجهزة بالكامل لتوفير تجربة استجمام رائعة للزوار وسط أجواء مميزة وآمنة للأطفال.</p>
-            <p><strong>الحدائق والمطاعم:</strong> يحتوي الموقع على كافيهات ومطاعم تقدم وجبات متنوعة ومشروبات باردة وساخنة، بجانب مساحات خضراء منسقة وممرات للمشي والراحة بعيداً عن صخب المدينة.</p>
-            
-            <a href="index.html" class="back-btn">⬅ العودة للرئيسية</a>
-        </section>
+    <h2>الأنشطة السياحية المميزة</h2>
+    <p><strong>الجلسات العائلية:</strong> مكان مناسب للاجتماعات العائلية والاستراحة.</p>
+    <p><strong>الأنشطة الترفيهية:</strong> قضاء وقت ممتع للكبار والأطفال وسط الأجواء الخضراء.</p>
+    <p><strong>التصوير:</strong> لقطات جميلة للطبيعة والمناظر الهادئة.</p>
 
-        <aside class="sidebar">
-            <img src="images/waha2.jpg" alt="المسابح في منتجع الواحة">
-            <img src="images/waha3.jpg" alt="الحدائق والأشجار في الواحة">
-        </aside>
-    </main>
+    <a href="index.html" class="btn">العودة للرئيسية ←</a>
+  </section>
+
+  <aside class="gallery">
+    <div class="ph"><img src="images/waha1.jpg" alt="الواحة" onerror="this.style.display='none'"></div>
+    <div class="ph"><img src="images/waha3.jpg" alt="جلسات الواحة" onerror="this.style.display='none'"></div>
+  </aside>
+</main>
 
 </body>
 </html>
